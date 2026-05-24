@@ -1,0 +1,21 @@
+name,age,gender,height,weight,ap_hi,ap_lo,cholesterol,glucose,smoke,alco,active
+Rahul Sharma,45,M,172,78,120,80,1,1,0,0,1
+Priya Patel,52,F,158,65,140,90,2,1,0,0,1
+Amit Verma,62,M,168,95,160,100,3,2,1,1,0
+Sneha Mehta,35,F,162,58,115,75,1,1,0,0,1
+Ramesh Joshi,71,M,165,82,170,110,3,3,0,0,0
+Kavya Reddy,29,F,160,55,110,70,1,1,0,0,1
+Suresh Kumar,54,M,170,88,138,88,2,1,1,0,0
+Ankit Gupta,48,M,178,92,145,95,2,2,1,0,0
+Lata Iyer,66,F,152,74,158,98,3,2,0,0,0
+Vikram Singh,41,M,182,84,122,82,1,1,0,0,1
+Meera Nair,39,F,160,61,112,72,1,1,0,0,1
+Rajesh Thakur,57,M,173,96,150,95,3,3,1,1,0
+Sunita Desai,68,F,155,70,168,104,3,2,0,0,0
+Manish Shah,44,M,180,83,128,84,1,1,0,0,1
+Divya Rao,50,F,163,67,132,86,2,1,0,0,1
+Arjun Kapoor,33,M,176,74,112,72,1,1,0,0,1
+Geeta Bhatt,64,F,157,76,162,102,3,3,0,0,0
+Rohit Malhotra,47,M,175,87,138,88,2,2,1,0,0
+Anjali Saxena,55,F,161,69,143,91,2,1,0,0,1
+Deepak Chauhan,60,M,169,93,152,97,3,2,1,1,0

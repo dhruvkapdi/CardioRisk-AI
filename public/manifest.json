@@ -1,0 +1,21 @@
+{
+  "name": "CardioRisk AI",
+  "short_name": "CardioRisk",
+  "description": "AI-powered cardiovascular risk prediction by Dhruv Kapdi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0284c7",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "medical"],
+  "lang": "en",
+  "scope": "/"
+}
